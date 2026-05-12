@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+
+# Data
+/train/
+/test_release/
+/hw3-data-release.tar
+/test_image_name_to_ids.json
+
+# Model outputs/checkpoints
+/outputs/
+*.pth
+
+# Generated predictions/results
+/test-results.json
+
+# Optional: ignore only if vendored/external and not part of your submission
+/Swin-Unet/
+/helping-docs/
