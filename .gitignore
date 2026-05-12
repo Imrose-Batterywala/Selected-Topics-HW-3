@@ -15,5 +15,4 @@ __pycache__/
 /test-results.json
 
 # Optional: ignore only if vendored/external and not part of your submission
-/Swin-Unet/
-/helping-docs/
+/helping_docs/
